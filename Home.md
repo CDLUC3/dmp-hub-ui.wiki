@@ -1,6 +1,6 @@
 Welcome to the dmp-hub-ui wiki!
 
-Authentication:
+### Authentication:
 
 Should be passed via the `Authorization: Bearer [api_token]` to each of the endpoints.
 
@@ -8,6 +8,8 @@ The following user tokens can be used for testing purposes:
 - 1111111111 - A researcher (non-admin user) from 'University of California System (universityofcalifornia.edu)'. This user should not have access at this point, but their DMPs will become important for their admins to see when we get to the dashboards. 
 - 2222222222 - An admin for 'University of California, Merced (ucmerced.edu)'
 - 3333333333 - An admin for 'University of California System (universityofcalifornia.edu)'
+
+### Endpoints:
 
 - `GET /me` - returns the current user's info 
 - `GET /contributor_roles` - returns the available contributor roles
